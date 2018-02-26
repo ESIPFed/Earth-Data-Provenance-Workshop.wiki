@@ -10,4 +10,4 @@
 * [Anthony Arendt](http://escience.washington.edu/people/anthony-arendt/), Senior Data Science Fellow, Senior Research Scientist
 * [Joe Hamman](http://joehamman.com/), NCAR Postdoc
 * [Jenny Muilenburg](http://escience.washington.edu/people/jenny-muilenburg/), UW Data Management Librarian
-*[Landung “Don” Setiawan](http://escience.washington.edu/people/landung-don-setiawan/), eScience Data Technician
+* [Landung “Don” Setiawan](http://escience.washington.edu/people/landung-don-setiawan/), eScience Data Technician
