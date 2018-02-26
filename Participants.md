@@ -6,7 +6,8 @@
 * [Doug Fils](http://staffdirectory.oceanleadership.org/douglas-fils), Consortium for Ocean Leadership
 * [Tom Narock](http://narock.github.io/), Notre Dame of Maryland University
 * [Steve Richard](https://www.iedadata.org/ieda-team/steve-richard/), Integrated Earth Data Alliance
-* [Daniel Garigo](http://dgarijo.com/), USC 
-* [Anthony Arendt](http://escience.washington.edu/people/anthony-arendt/), eScience
-* [Joe Hamman](http://joehamman.com/), NCAR
-* [Jenny Muilenburg](http://escience.washington.edu/people/jenny-muilenburg/), eScience
+* [Daniel Garigo](http://dgarijo.com/), USC ISI Postdoc
+* [Anthony Arendt](http://escience.washington.edu/people/anthony-arendt/), Senior Data Science Fellow, Senior Research Scientist
+* [Joe Hamman](http://joehamman.com/), NCAR Postdoc
+* [Jenny Muilenburg](http://escience.washington.edu/people/jenny-muilenburg/), UW Data Management Librarian
+*[Landung “Don” Setiawan](http://escience.washington.edu/people/landung-don-setiawan/), eScience Data Technician
