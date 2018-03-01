@@ -10,7 +10,7 @@
 * 9:00am : Get started
 * 10:30am - 11:00am: Break
 * 12:30pm - 2:00pm: Catered Lunch @eScience
-* 3:30pm - 3:15pm: Break
+* 3:00pm - 3:15pm: Break
 * 4:30pm : Day 2 Finished
 * 5:00pm : [Agua Verde](https://goo.gl/maps/7uphtQVtyi52) for happy hour + dinner
 
