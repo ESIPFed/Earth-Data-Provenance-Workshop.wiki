@@ -1,5 +1,4 @@
 ### Tuesday, March 27th
-Breakfast on your own. Coffee + pastry will be available during the morning.
 * 9:00am : Get started
 * 10:30am - 11:00am   : Break
 * 12:30pm - 2:00pm   : Catered Lunch @eScience
@@ -8,7 +7,6 @@ Breakfast on your own. Coffee + pastry will be available during the morning.
 * 6:30pm: Group Dinner (Location TBD)
 
 ### Wednesday, March 28th
-Breakfast on your own. Coffee + pastry will be available during the morning.
 * 9:00am : Get started
 * 10:30am - 11:00am: Break
 * 12:30pm - 2:00pm: Catered Lunch @eScience
