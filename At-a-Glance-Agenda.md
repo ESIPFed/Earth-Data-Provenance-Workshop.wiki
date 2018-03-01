@@ -1,5 +1,5 @@
 ### Tuesday, March 27th
-* 9:00am : Get started
+* 8:30am : Get started
 * 10:30am - 11:00am   : Break
 * 12:30pm - 2:00pm   : Catered Lunch @eScience
 * 3:30pm - 4:00pm   : Break
