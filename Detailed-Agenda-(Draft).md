@@ -1,3 +1,5 @@
+[Tuesday](#Tuesday) | [Wednesday](#Wednesday) | [Thursday](#Thursday)
+
 # Tuesday, March 27
 
 *Morning*
@@ -23,7 +25,7 @@
 * 5:00 to 5:30 - Debrief (group to discuss thoughts on the process/progress)
 * 6:00 to 8:00 - Dinner Out
 
-# Wednesday, March 28
+# Wednesday
 
 *Morning*
 * 07:00 to 08:00 - Out of town attendees get breakfast at the Pineapple Cafe 
