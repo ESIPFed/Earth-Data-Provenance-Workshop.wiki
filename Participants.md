@@ -12,4 +12,5 @@
 * [Jenny Muilenburg](http://escience.washington.edu/people/jenny-muilenburg/), UW Data Management Librarian
 * [Landung “Don” Setiawan](http://escience.washington.edu/people/landung-don-setiawan/), eScience Data Technician
 * [Christina Bandaragoda](http://escience.washington.edu/people/christina-bandaragoda/), UW Civil & Environmental Engineering, Senior Research Scientist
+* [Emilio Mayorga](http://www.nanoos.org/about_nanoos/people.php?committee=DMAC)
 
