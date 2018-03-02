@@ -1,4 +1,4 @@
-[Tuesday](#Tuesday) | [Wednesday](#Wednesday) | [Thursday](#Thursday)
+[Tuesday](#Tuesday) | [Wednesday](#wednesday) | [Thursday](#Thursday)
 
 # Tuesday, March 27
 
