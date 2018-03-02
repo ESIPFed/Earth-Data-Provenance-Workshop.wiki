@@ -1,6 +1,6 @@
-[Tuesday](#Tuesday) | [Wednesday](#wednesday) | [Thursday](#Thursday)
+[Tuesday](#tuesday-march-27) | [Wednesday](#wednesday-march-28) | [Thursday](#thursday-march-29)
 
-# Tuesday, March 27
+## Tuesday, March 27
 
 *Morning*
 * 07:00 to 08:00 - Out of town attendees get breakfast at the Pineapple Cafe 
@@ -25,7 +25,7 @@
 * 5:00 to 5:30 - Debrief (group to discuss thoughts on the process/progress)
 * 6:00 to 8:00 - Dinner Out
 
-## Wednesday
+## Wednesday, March 28
 
 *Morning*
 * 07:00 to 08:00 - Out of town attendees get breakfast at the Pineapple Cafe 
@@ -42,7 +42,7 @@
 * 3:30 to 4:00 - Free Idea Sharing - Go for a walk, find a corner. 
 * 4:30 to 6:00 - [Agua Verde](https://goo.gl/maps/7uphtQVtyi52) for happy hour + dinner
 
-# Thursday, March 29
+## Thursday, March 29
 
 *Morning*
 * 07:00 to 08:00 - Out of town attendees get breakfast at the Pineapple Cafe 
