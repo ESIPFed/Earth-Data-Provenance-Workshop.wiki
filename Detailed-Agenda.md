@@ -1,4 +1,4 @@
-# I. Tuesday, March 27
+# Tuesday, March 27
 
 *Morning*
 * 07:00 to 08:00 - Out of town attendees get breakfast at the Pineapple Cafe 
@@ -24,27 +24,27 @@
 * 5:00 to 5:30 - Debrief (group to discuss thoughts on the process/progress)
 * 6:00 to 8:00 - Dinner Out
 
-# II. Wednesday, March 28
+# Wednesday, March 28
 
 *Morning*
 * 07:00 to 08:00 - Out of town attendees get breakfast at the Pineapple Cafe 
-* 08:30 to 10:00 - eScience activity overview
+* 08:30 to 10:00 - 
 * 10:00 to 10:30 - Break
 * 10:30 to 12:00 - Sub-group Activity - eScience problem solving
 * 12:00 to 1:30 - Catered Lunch at eScience
 
 *Afternoon*
-1:30 to 2:00 - eScience Activity Overview
-2:00 to 2:15 - eScience participants present their problem
-2:15 to 3:00 - Sub-groups work through problem
-3:00 to 3:30 - BREAK
-3:30 to 4:00 - Free Idea Sharing - Go for a walk, find a corner. 
-4:00 to 6:00 - Happy Hour Agua Verde Café and Paddle Club
+* 1:30 to 2:00 - eScience Activity Overview
+* 2:00 to 2:15 - eScience participants present their problem
+* 2:15 to 3:00 - Sub-groups work through problem
+* 3:00 to 3:30 - Break
+* 3:30 to 4:00 - Free Idea Sharing - Go for a walk, find a corner. 
+* 4:00 to 6:00 - [Agua Verde](https://goo.gl/maps/7uphtQVtyi52) for happy hour + dinner
 
-# V. Thursday, March 29
+# Thursday, March 29
 
-Morning
-08:00 to 08:30 - Gather for informal continental breakfast at the Powell Center
-08:30 to 09:30 - Group Discussion – What are the next steps?
-09:30 to 11:00 - Sub-groups (Planning for productivity)
-11:00 to 13:00 - Final Debrief (Working Lunch)
+*Morning*
+* 8:00 to 8:30 - Gather for informal continental breakfast at the Powell Center
+* 8:30 to 9:30 - Group Discussion – What are the next steps?
+* 9:30 to 11:00 - Sub-groups (Planning for productivity)
+* 11:00 to 13:00 - Final Debrief (Working Lunch)
