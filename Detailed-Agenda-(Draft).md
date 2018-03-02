@@ -39,7 +39,7 @@
 * 2:15 to 3:00 - Sub-groups work through problem
 * 3:00 to 3:30 - Break
 * 3:30 to 4:00 - Free Idea Sharing - Go for a walk, find a corner. 
-* 4:00 to 6:00 - [Agua Verde](https://goo.gl/maps/7uphtQVtyi52) for happy hour + dinner
+* 4:30 to 6:00 - [Agua Verde](https://goo.gl/maps/7uphtQVtyi52) for happy hour + dinner
 
 # Thursday, March 29
 
