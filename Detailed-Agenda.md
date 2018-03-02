@@ -5,7 +5,7 @@
 * 08:30 to 09:00 - Welcome to eScience (Anthony Arendt, eScience) + Coffee & Pastry
 * 09:00 to 10:30 - Overview and Workshop Motivation (Annie Burgess, ESIP | Sky Bristol, USGS)
   * What have **you** done? 
-    * 5 minute lightning talk about your provenance background 
+    * Optional 5 minute lightning talk about your provenance work 
   * Sub-groups - how and why
   * Describe Workshop Goals
 * 10:30 to 11:00 - Break
@@ -44,7 +44,8 @@
 # Thursday, March 29
 
 *Morning*
-* 8:00 to 8:30 - Gather for informal continental breakfast at the Powell Center
-* 8:30 to 9:30 - Group Discussion – What are the next steps?
-* 9:30 to 11:00 - Sub-groups (Planning for productivity)
-* 11:00 to 13:00 - Final Debrief (Working Lunch)
+* 07:00 to 08:00 - Out of town attendees get breakfast at the Pineapple Cafe 
+* 8:30 to 10:00 - Group Discussion – What are the next steps?
+* 10:00 to 10:30 - Break
+* 10:30 to 11:30 - Sub-groups (Planning for productivity)
+* 11:30 to 12:30 - Final Debrief 
