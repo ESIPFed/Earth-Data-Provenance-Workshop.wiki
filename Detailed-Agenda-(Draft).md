@@ -7,7 +7,7 @@ Jump to:  [Tuesday](#tuesday-march-27) | [Wednesday](#wednesday-march-28) | [Thu
 * 08:30 to 09:00 - Welcome to eScience (Anthony Arendt, eScience) + Coffee & Pastry
 * 09:00 to 10:30 - Overview and Workshop Motivation (Annie Burgess, ESIP | Sky Bristol, USGS)
   * Developer showcase: What have **you** done? 
-    * Optional 5 minute lightning talk to present provenance work you have developed. 
+    * Optional lightning talk to present provenance work you have developed. 
   * Describe Workshop Goals
 * 10:30 to 11:00 - Break
 * 11:00 to 12:00 - Revisit Goals 
