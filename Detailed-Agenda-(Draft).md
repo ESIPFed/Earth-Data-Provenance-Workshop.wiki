@@ -35,8 +35,8 @@ Jump to:  [Tuesday](#tuesday-march-27) | [Wednesday](#wednesday-march-28) | [Thu
 * 12:00 to 1:30 - Catered Lunch at eScience
 
 *Afternoon*
-* 1:30 to 2:00 - eScience Activity Overview
-* 2:00 to 2:15 - eScience participants present their problem
+* 1:30 to 2:00 - eScience Activity Overview 
+* 2:00 to 2:15 - eScience Participants Present Challenge
 * 2:15 to 3:00 - Sub-groups work through problem
 * 3:00 to 3:30 - Break
 * 3:30 to 4:00 - Free Idea Sharing - Go for a walk, find a corner. 
