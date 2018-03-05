@@ -6,8 +6,8 @@ Jump to:  [Tuesday](#tuesday-march-27) | [Wednesday](#wednesday-march-28) | [Thu
 * 07:00 to 08:00 - Out of town attendees get breakfast at the Pineapple Cafe 
 * 08:30 to 09:00 - Welcome to eScience ([Anthony Arendt](http://escience.washington.edu/people/anthony-arendt/), eScience) + Coffee & Pastry
 * 09:00 to 10:30 - Overview and Workshop Motivation (Annie Burgess, ESIP | Sky Bristol, USGS)
-  * Developer showcase: What have **you** done? 
-    * Optional lightning talk to present provenance work you have developed. 
+  * Developer showcase (Optional lightning talk to present provenance work you have developed) 
+     * Presenter 1
   * Describe Workshop Goals
 * 10:30 to 11:00 - Break
 * 11:00 to 12:00 - Revisit Goals 
