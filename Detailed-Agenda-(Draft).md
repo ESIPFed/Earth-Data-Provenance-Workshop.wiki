@@ -23,7 +23,7 @@ Jump to:  [Tuesday](#tuesday-march-27) | [Wednesday](#wednesday-march-28) | [Thu
 * 3:00 to 3:30 - Break
 * 3:30 to 5:00 - Group Discussion - Prioritize Use Cases and Deliverables
 * 5:00 to 5:30 - Debrief (group to discuss thoughts on the process/progress)
-* 6:00 to 8:00 - Dinner Out at [Ivars](https://goo.gl/maps/8LZR41BLZaU2)
+* 6:00 to 8:00 - Dinner Out at [Ivars Salmon House](https://goo.gl/maps/8LZR41BLZaU2)
 
 ## Wednesday, March 28
 
