@@ -29,9 +29,9 @@ Jump to:  [Tuesday](#tuesday-march-27) | [Wednesday](#wednesday-march-28) | [Thu
 
 *Morning*
 * 07:00 to 08:00 - Out of town attendees get breakfast at the Pineapple Cafe 
-* 08:30 to 10:00 - 
+* 08:30 to 10:00 - Focus on Interoperability
 * 10:00 to 10:30 - Break
-* 10:30 to 12:00 - 
+* 10:30 to 12:00 - Pick a Spec... use case visioning
 * 12:00 to 1:30 - Catered Lunch at eScience
 
 *Afternoon*
@@ -46,7 +46,7 @@ Jump to:  [Tuesday](#tuesday-march-27) | [Wednesday](#wednesday-march-28) | [Thu
 
 *Morning*
 * 07:00 to 08:00 - Out of town attendees get breakfast at the Pineapple Cafe 
-* 8:30 to 10:00 - Group Discussion – What are the next steps?
+* 8:30 to 10:00 - Group Discussion – How to Coordinate Moving Forward?
 * 10:00 to 10:30 - Break
 * 10:30 to 11:30 - Sub-groups (Planning for productivity)
 * 11:30 to 12:30 - Final Debrief 
