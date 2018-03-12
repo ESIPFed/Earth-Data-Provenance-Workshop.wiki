@@ -31,7 +31,7 @@ Jump to:  [Tuesday](#tuesday-march-27) | [Wednesday](#wednesday-march-28) | [Thu
 * 07:00 to 08:00 - Out of town attendees get breakfast at the Pineapple Cafe 
 * 08:30 to 10:00 - 
 * 10:00 to 10:30 - Break
-* 10:30 to 12:00 - Sub-group Activity - eScience problem solving
+* 10:30 to 12:00 - 
 * 12:00 to 1:30 - Catered Lunch at eScience
 
 *Afternoon*
