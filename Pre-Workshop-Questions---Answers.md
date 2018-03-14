@@ -1,4 +1,4 @@
-## Say the BIG IDEA for the workshop is near-real time Data provenance for all Earth science data. What is your gut reaction?
+### Say the BIG IDEA for the workshop is near-real time Data provenance for all Earth science data. What is your gut reaction?
 
 * We really should be able to do that and I think we’re closer than we realize, under the context that people instrument their code, i.e. collect information as it is generated. I think that if we try to gather provenance after the fact, it’s falling into the metadata black hole. 
 
@@ -22,7 +22,7 @@
 
 * THis is something we’ve all been striving for. Needs cross agency coordination. Key word is interoperable. Up until now, many, many efforts have existed. WE all have capabilities. How do we have an agreed-upon interoperable best practices, standards, that we all agree. Upon. HOW ARE WE GOING TO GET INTEROPERABILITY. Data producers say within NASA and NOAA generating provenance records that are easily consumable by universities, NCAR, those entities are also developing provenance. Bread crumbs that are interoperable and consumed. The provenance capabilities work great within our organizations, but we haven’t put them together end to end, cross agency problem. 
 
-## Do you think there is any low-hanging fruit in terms of implementing provenance? What do you think the first steps would be toward that idea?
+### Do you think there is any low-hanging fruit in terms of implementing provenance? What do you think the first steps would be toward that idea?
 
 * Low hanging fruit would be modeled weather because the metadata is rich. They have had the mindset for decades. Their students and scientists share that. They have a big corpus of well documented information that is already built into the data files. Really good examples at DataONE.
 
@@ -44,7 +44,7 @@
 
 * To pick something, pick a spec and get buy-in across the board end to end. From data producers to data consumers. We all have capabilities that exist today. We have systems that are running already in our own silos. What if we settle on SOMETHING.
 
-## What are the impedance points you initially think of?
+### What are the impedance points you initially think of?
 
 * There is often a mismatch of what individuals document and what is in their heads. USGS is responsible for wall to wall national datasets. You can ask anyone of the people that contribute, they know the provenance, but none of it is captured. There is a mismatch between how they think and work and what is produced and delivered. It is such a simple, cheap answer. Unless there is a simple way to capture provenance, they won’t do it. 
 
@@ -66,7 +66,7 @@
 
 * Technology is not technology, it is politics and timing. Many organizations have funded provenance capabilities. The impedance is coordination. Its not a technical issue. We have the technical chopps. Coordinating the the tougher challenge. 
 
-## Is this a technology-solvable problem?
+### Is this a technology-solvable problem?
 
 * Things are changing quite a bit. There is a huge amount of information constantly flowing around. Just as gaming drove the development of the pc industry. Metadata and provenance is being driven by social networks; there is an incredible amount of provenance information in there. Biomedical, weather, astronomy - they add provenance. Ecology, not so much. 
 
@@ -86,7 +86,7 @@
 
 * The main pain point is NOT technology. Maybe we don’t have an agreed upon technology or standard (ISO or W3c-PROV). The tougher challenge is how to coordinate. 
 
-## Do you think that those developing the technology have sufficient knowledge of what ‘users’ want provenance data for?
+### Do you think that those developing the technology have sufficient knowledge of what ‘users’ want provenance data for?
 
 * The users of provenance what different things from it. You have to capture enough provenance to capture what end-users want. Users want VASTLY different things. Valid, but different. There is probably some high-level basic uses that everyone can agree on. If we could get a very basic system with something tangible that people can access, then the rest of the use cases can fall in line. 
 
@@ -106,7 +106,7 @@
 
 * There are many different kinds of users. Some users are university folks, other users could be other data systems, other users are within the same agency. A NASA mission could be generating provenance and a user could be a DAAC. A DAAC could be generating provenance. Its everybody. Many, maybe not all, provenance capabilities have end users in mind. Many funded NASA activities, would not be funded if they did not involve the stakeholders. The reality of the funding paradigm is that if you develop more than you’re requirement, than you have developed more than you have needed. Many tech people have developed closed system, because the funding isn’t there. Reality of things. Individual provenance efforts are addressing the needs of their users. 
 
-## Do you have anything you’d like to see on the agenda?
+### Do you have anything you’d like to see on the agenda?
 
 * How do we operationalize this stuff? What will people need 5 years from now. 
 * What are innovative people doing with data? How do we get around just doing what as worked in the past?
