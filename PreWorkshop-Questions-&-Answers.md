@@ -1,4 +1,4 @@
-### Say the BIG IDEA for the workshop is near-real time Data provenance for all Earth science data. What is your gut reaction?
+### Say the BIG IDEA for the workshop is how to develop a provenance system for all Earth science data. What is your gut reaction?
 
 * We really should be able to do that and I think we’re closer than we realize, under the context that people instrument their code, i.e. collect information as it is generated. I think that if we try to gather provenance after the fact, it’s falling into the metadata black hole. 
 
