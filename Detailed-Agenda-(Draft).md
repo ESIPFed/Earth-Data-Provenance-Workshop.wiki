@@ -47,6 +47,8 @@ Jump to:  [Tuesday](#tuesday-march-27) | [Wednesday](#wednesday-march-28) | [Thu
 *Morning*
 * 07:00 to 08:00 - Out of town attendees get breakfast at the Pineapple Cafe 
 * 8:30 to 10:00 - Group Discussion – How to Coordinate Moving Forward?
+  ** Working Group Leads
+  ** Proposal Opportunities
 * 10:00 to 10:30 - Break
 * 10:30 to 11:30 - Sub-groups (Planning for productivity)
 * 11:30 to 12:30 - Final Debrief 
