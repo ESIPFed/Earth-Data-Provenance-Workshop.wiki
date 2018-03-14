@@ -28,7 +28,7 @@
 
 * Encourage the data centers to create provenance for data that they are serving. Sky is starting to do this. They have written documents of the raw observations and these are then the data that they are serving. A first step would be taking some of the technical implementations, and trying to scale it up. Try deploying on a larger system. 
 
-* 1) Project 418 and schema.org and Google creating a search engine for datasets. The technical aspect of using json ld lends itself to provenance. If the facilities are going to the trouble of creating these, if we could make it incredibly easy to drop in a provenance trace, we could get a critical mass of materials out there for people to play with. 2) Lots of potential in the realm of physical samples. Rock, water, air - the importance of samples in terms of the downstream derived products that arrive lend itself to a provenance approach. Geoscience Australia is doing that in spades, partly because it was mandated.
+* Project 418 and schema.org and Google creating a search engine for datasets. The technical aspect of using json ld lends itself to provenance. If the facilities are going to the trouble of creating these, if we could make it incredibly easy to drop in a provenance trace, we could get a critical mass of materials out there for people to play with. 2) Lots of potential in the realm of physical samples. Rock, water, air - the importance of samples in terms of the downstream derived products that arrive lend itself to a provenance approach. Geoscience Australia is doing that in spades, partly because it was mandated.
 
 * There was a lot of work done with the recent climate assessment - there was a prov track that ended up in that report. The low hanging fruit would be to take a careful look at what they did with the climate assessment and see if that could be scaled out. Are there other arens that could be scaled out, i.e. have technologies been developed in other realms could be applied? Look around and see what existing technology is there. 
 
@@ -90,7 +90,7 @@
 
 * The users of provenance what different things from it. You have to capture enough provenance to capture what end-users want. Users want VASTLY different things. Valid, but different. There is probably some high-level basic uses that everyone can agree on. If we could get a very basic system with something tangible that people can access, then the rest of the use cases can fall in line. 
 
-* No. I couldn’t honestly answer what my community wants provenance for.
+* No. I can't really speak to what the rest of my community wants data provenance for.
 
 * It runs the gamut. Some do. Scientists will need to articulate what they want to do with those data. The why will really need to be understood. 
 
