@@ -22,7 +22,7 @@
 
 * THis is something we’ve all been striving for. Needs cross agency coordination. Key word is interoperable. Up until now, many, many efforts have existed. WE all have capabilities. How do we have an agreed-upon interoperable best practices, standards, that we all agree. Upon. HOW ARE WE GOING TO GET INTEROPERABILITY. Data producers say within NASA and NOAA generating provenance records that are easily consumable by universities, NCAR, those entities are also developing provenance. Bread crumbs that are interoperable and consumed. The provenance capabilities work great within our organizations, but we haven’t put them together end to end, cross agency problem. 
 
-### Do you think there is any low-hanging fruit in terms of implementing provenance? What do you think the first steps would be toward that idea?
+### 2. Do you think there is any low-hanging fruit in terms of implementing provenance? What do you think the first steps would be toward that idea?
 
 * Low hanging fruit would be modeled weather because the metadata is rich. They have had the mindset for decades. Their students and scientists share that. They have a big corpus of well documented information that is already built into the data files. Really good examples at DataONE.
 
