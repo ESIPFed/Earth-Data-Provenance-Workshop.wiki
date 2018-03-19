@@ -39,7 +39,7 @@ Jump to:  [Tuesday](#tuesday-march-27) | [Wednesday](#wednesday-march-28) | [Thu
 * 2:00 to 2:15 - eScience Participants Present Challenge
 * 2:15 to 3:00 - Sub-groups work through problem
 * 3:00 to 3:30 - Break
-* 3:30 to 4:00 - Free Idea Sharing - Go for a walk, find a corner. 
+* 3:30 to 4:00 - Free Idea Sharing - Gather... then go for a walk, find a corner, exchange ideas.
 * 4:30 to 6:00 - [Agua Verde](https://goo.gl/maps/7uphtQVtyi52) for happy hour + dinner
 
 ## Thursday, March 29
