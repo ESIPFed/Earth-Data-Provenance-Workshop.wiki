@@ -18,8 +18,8 @@ Jump to:  [Tuesday](#tuesday-march-27) | [Wednesday](#wednesday-march-28) | [Thu
   * Updates on related group activities (DataONE, NASA, USGS, Others)
 
 *Afternoon*
-* 1:30 to 2:00 - Doug Fils and Tom Narock demonstrate [Provisium](http://provisium.io/)
-* 2:00 to 3:00 - 
+* 1:30 to 2:15 - Doug Fils and Tom Narock demonstrate [Provisium](http://provisium.io/)
+* 2:15 to 3:00 - Implementation and Expression: Keys to Interoperability (Roadblocks)
 * 3:00 to 3:30 - Break
 * 3:30 to 5:00 - Group Discussion - Prioritize Use Cases and Deliverables
 * 5:00 to 5:30 - Debrief (group to discuss thoughts on the process/progress)
