@@ -21,9 +21,9 @@ Jump to:  [Tuesday](#tuesday-march-27) | [Wednesday](#wednesday-march-28) | [Thu
 
 *Afternoon*
 * 1:30 to 2:15 - Doug Fils and Tom Narock demonstrate [Provisium](http://provisium.io/)
-* 2:15 to 3:00 - Implementation and Expression: Keys to Interoperability (Roadblocks)
-* 3:00 to 3:30 - Break
-* 3:30 to 5:00 - Group Discussion - Prioritize Use Cases and Deliverables
+* 2:15 to 3:30 - Implementation and Expression: Keys to Interoperability (Roadblocks)
+* 3:30 to 4:00 - Break
+* 4:00 to 5:00 - Group Discussion - Prioritize Use Cases and Deliverables
 * 5:00 to 5:30 - Debrief (group to discuss thoughts on the process/progress)
 * 6:00 to 8:00 - Dinner Out at [Ivars Salmon House](https://goo.gl/maps/8LZR41BLZaU2)
 
