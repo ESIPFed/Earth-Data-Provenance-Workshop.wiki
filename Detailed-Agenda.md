@@ -16,7 +16,7 @@ Jump to:  [Tuesday](#tuesday-march-27) | [Wednesday](#wednesday-march-28) | [Thu
   * Goal 1
   * Goal 2
   * Goal 3
-* 12:00 to 1:30 - Working Lunch (@eScience)
+* 12:30 to 1:30 - Working Lunch (@eScience)
   * Updates on related group activities (DataONE, NASA, USGS, Others)
 
 *Afternoon*
