@@ -34,7 +34,7 @@ Jump to:  [Tuesday](#tuesday-march-27) | [Wednesday](#wednesday-march-28) | [Thu
 * 08:30 to 10:30 - Focus on Interoperability
 * 10:30 to 11:00 - Break
 * 11:00 to 12:30 - Pick a Spec... use case visioning
-* 12:00 to 1:30 - Catered Lunch at eScience
+* 12:30 to 1:30 - Catered Lunch at eScience
 
 *Afternoon*
 * 1:30 to 2:00 - eScience Activity Overview 
